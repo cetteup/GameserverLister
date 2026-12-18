@@ -21,6 +21,7 @@ class GamespyPrincipal(Principal):
     TripleThreeNetworks_com = '333networks.com'
     BF1942_org = 'bf1942.org'
     BF2Hub_com = 'bf2hub.com'
+    BFVMSTR_com = 'bfvmstr.com'
     Crymp_org = 'crymp.org'
     Errorist_eu = 'errorist.eu'
     FH2_dev = 'fh2.dev'

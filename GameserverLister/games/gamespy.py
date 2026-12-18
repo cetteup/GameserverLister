@@ -12,6 +12,9 @@ GAMESPY_PRINCIPAL_CONFIGS: Dict[GamespyPrincipal, GamespyPrincipalConfig] = {
     GamespyPrincipal.BF2Hub_com: GamespyPrincipalConfig(
         hostname='{0}.master.bf2hub.com'
     ),
+    GamespyPrincipal.BFVMSTR_com: GamespyPrincipalConfig(
+        hostname='{0}.master.bfvmstr.com'
+    ),
     GamespyPrincipal.Crymp_org: GamespyPrincipalConfig(
         hostname='crymp.org'
     ),
@@ -82,6 +85,7 @@ GAMESPY_GAME_CONFIGS: Dict[GamespyGame, GamespyGameConfig] = {
         query_type=0,
         port=28900,
         principals=[
+            GamespyPrincipal.BFVMSTR_com,
             GamespyPrincipal.OpenSpy_net,
             GamespyPrincipal.Qtracker_com
         ]
